@@ -1,0 +1,19 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Node (if used later)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Extension specific (if packed)
+*.crx
+*.pem
+
+# Local config (optional)
+local_config.json

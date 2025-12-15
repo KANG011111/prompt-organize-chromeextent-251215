@@ -1,0 +1,57 @@
+{
+    "version": 1,
+    "categories": [
+        {
+            "name": "SEO",
+            "items": [
+                {
+                    "id": "seo_meta_desc_v1",
+                    "title": "Meta Description Generator",
+                    "content": "Please act as an SEO expert. Write a meta description for the following keyword: {{keyword}}. Keep it under 160 characters and make it enticing for clicks.",
+                    "tags": [
+                        "meta",
+                        "seo"
+                    ],
+                    "updatedAt": "2025-12-15"
+                },
+                {
+                    "id": "seo_keyword_cluster",
+                    "title": "Keyword Clustering",
+                    "content": "Group the following keywords into semantic clusters for a topic authority strategy: \n\n{{keywords_list}}",
+                    "tags": [
+                        "keyword",
+                        "strategy"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "WordPress",
+            "items": [
+                {
+                    "id": "wp_plugin_idea",
+                    "title": "WP Plugin Logic",
+                    "content": "I need to write a WordPress plugin that does the following: \n\n{{requirements}}\n\nPlease provide the folder structure and the main PHP file code.",
+                    "tags": [
+                        "plugin",
+                        "php"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "社群",
+            "items": [
+                {
+                    "id": "social_fb_engaging",
+                    "title": "Engaging FB Post",
+                    "content": "Rewrite the following text into an engaging Facebook post using emojis and a conversational tone. Focus on getting comments. \n\n{{text}}",
+                    "tags": [
+                        "facebook",
+                        "engagement"
+                    ]
+                }
+            ]
+        }
+    ]
+}
